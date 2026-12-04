@@ -52,7 +52,9 @@ The [latest release](https://github.com/imathanasia/netgear-r7000p-ddwrt-entware
 - `SHA256SUMS` for both images.
 - A zip archive of this repository.
 
-These are mirrors of the official DD-WRT r66387 R7000P files. They are not a custom firmware build. The extra applications live on the USB stick under Entware. See [docs/firmware.md](docs/firmware.md) for the exact file to use and the checksums.
+The `v1.1-custom` release adds a custom image built from that file. It changes defaults only: dark UI, radios off, USB and Entware autostart, SSH, boot wait and a project badge. Applications stay on the USB stick under Entware. See [docs/custom-build.md](docs/custom-build.md) and [docs/firmware.md](docs/firmware.md).
+
+The custom image is statically verified and has not been written to NAND. Flash it only if you accept that hardware testing is still pending.
 
 ## Install
 
