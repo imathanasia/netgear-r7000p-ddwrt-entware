@@ -43,6 +43,17 @@ The full list is in [docs/services.md](docs/services.md).
 | Firmware | DD-WRT v3.0-r66387 std, Linux 4.4.302 |
 | Extra storage | 4 GB ext4 USB stick labelled `Optware`, mounted at `/opt` |
 
+## Downloads
+
+The [latest release](https://github.com/imathanasia/netgear-r7000p-ddwrt-entware/releases/latest) has the two DD-WRT images used in this project:
+
+- `ddwrt-r66387-factory-to-dd-wrt.chk` for the first flash from Netgear firmware.
+- `ddwrt-r66387-webflash.bin` for later DD-WRT upgrades.
+- `SHA256SUMS` for both images.
+- A zip archive of this repository.
+
+These are mirrors of the official DD-WRT r66387 R7000P files. Check the SHA-256 values before using them.
+
 ## Install
 
 The normal route uses the Netgear web interface and a `factory-to-dd-wrt.chk` file from the DD-WRT R7000P folder. No serial console is needed. The steps are written for someone doing this for the first time in [docs/install.md](docs/install.md).

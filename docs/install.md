@@ -7,7 +7,7 @@ This guide uses the Netgear web interface. It applies to a stock R7000P that sti
 - The router and its original power supply.
 - A computer connected by Ethernet to one of the LAN ports.
 - The admin password for the stock router.
-- The R7000P `factory-to-dd-wrt.chk` file from a DD-WRT beta build for `netgear-r7000P`.
+- The R7000P `factory-to-dd-wrt.chk` file from a DD-WRT beta build for `netgear-r7000P`. The [latest release](https://github.com/imathanasia/netgear-r7000p-ddwrt-entware/releases/latest) mirrors the build used here, with checksums.
 - About 30 minutes and a stable power supply.
 
 Do not use a file from the `netgear-r8000` folder and do not start with a `.bin` file. The `.chk` file is for the first flash from Netgear firmware. The `.bin` file is for later DD-WRT upgrades.
