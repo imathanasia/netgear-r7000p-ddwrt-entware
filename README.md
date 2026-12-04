@@ -52,7 +52,7 @@ The [latest release](https://github.com/imathanasia/netgear-r7000p-ddwrt-entware
 - `SHA256SUMS` for both images.
 - A zip archive of this repository.
 
-These are mirrors of the official DD-WRT r66387 R7000P files. Check the SHA-256 values before using them.
+These are mirrors of the official DD-WRT r66387 R7000P files. They are not a custom firmware build. The extra applications live on the USB stick under Entware. See [docs/firmware.md](docs/firmware.md) for the exact file to use and the checksums.
 
 ## Install
 
