@@ -1,0 +1,14 @@
+*.bin
+*.chk
+*.trx
+*.zip
+*.tar
+*.tar.gz
+*.key
+*.pem
+*password*
+*secret*
+*dumps*/
+*private*/
+docs/private*
+images/*login*.png
