@@ -26,7 +26,7 @@ This page collects the parts of the investigation that are useful to the next pe
 
 The stock shell write was the only method that flashed this specific unit. A full NAND backup was made first. The router then booted DD-WRT without serial help.
 
-The DD-WRT CHK includes the Broadcom DHD driver, so the radios are available after a normal flash. They were disabled on purpose because the device was prepared as a wired appliance.
+The DD-WRT CHK includes the Broadcom DHD driver, so the radios are available after a normal flash. The v1.1 custom image disabled them on purpose. v1.2 corrects that and restores AP mode.
 
 Entware runs from USB and gives the router far more software than the 28 MB root filesystem could hold. Installing applications did not require a firmware rebuild.
 

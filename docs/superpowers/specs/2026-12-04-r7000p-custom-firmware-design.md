@@ -7,7 +7,7 @@ Build a flashable R7000P image that is clearly ours while keeping the working DD
 ## Goals
 
 - Dark GUI style at first boot.
-- Both radios disabled at first boot and after a reset.
+- Both radios on in AP mode at first boot and after a reset.
 - USB storage and automount enabled by default.
 - A startup hook that starts `/opt/etc/init.d/rc.unslung` when the labelled USB stick is present.
 - A project badge or version suffix visible in the GUI.

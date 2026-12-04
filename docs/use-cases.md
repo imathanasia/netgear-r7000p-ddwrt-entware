@@ -16,9 +16,9 @@ The R7000P in this project is wired first. Radios are off, DNS filtering is on, 
 
 ## Wired first setup
 
-Both radios are disabled in `Wireless -> Basic Settings`. DHCP still hands out the router address to clients. When the router is accessed only by cable, the DNS filter sees every device on the LAN and the wireless chipsets draw no power.
+Both radios are on in AP mode by default. DHCP hands out 192.168.1.x addresses. To run a wired-only setup, set both network modes to Disabled in `Wireless -> Basic Settings`.
 
-To turn Wi-Fi back on, set `Network Mode` to `AP` for both interfaces in the DD-WRT wireless page and apply. Check the local country settings before using a radio.
+To turn Wi-Fi off, set `Network Mode` to `Disabled` for both interfaces in the DD-WRT wireless page and apply. Check the local country settings before using a radio.
 
 ## Media stack
 
